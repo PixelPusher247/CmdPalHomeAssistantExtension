@@ -40,7 +40,7 @@ Settings are stored at `%LocalAppData%\HomeAssistantExtension\settings.json`. Th
 
 ## Building
 
-Requires .NET 9 SDK and Visual Studio 2022.
+Requires .NET 10 SDK and Visual Studio 2026.
 
 ```bash
 git clone <repo-url>
